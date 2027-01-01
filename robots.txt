@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Adicione a URL do sitemap quando o site estiver publicado:
+# Sitemap: https://seu-dominio.com/sitemap.xml
