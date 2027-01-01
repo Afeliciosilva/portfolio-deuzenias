@@ -4,6 +4,8 @@ Portfólio profissional de **Deuzenias Silva**, Desenvolvedor Java Júnior com f
 
 > **Stack:** HTML5 semântico · CSS3 moderno (Grid, Flexbox, variáveis e temas) · JavaScript puro (Vanilla JS)
 
+> **Site publicado:** <https://afeliciosilva.github.io/portfolio-deuzenias/> (GitHub Pages)
+
 ---
 
 ## Visão geral
@@ -19,7 +21,7 @@ Portfólio profissional de **Deuzenias Silva**, Desenvolvedor Java Júnior com f
 - **Formulário de contato via `mailto`**, com validação no cliente e máscara de contagem de caracteres. Nenhum dado é enviado ou armazenado pelo site.
 - **Microinterações** com CSS e JS, respeitando `prefers-reduced-motion` e `prefers-contrast`.
 - **Estilos de impressão** para gerar uma versão limpa em PDF.
-- **SEO e compartilhamento**: metadados, Open Graph, Twitter Card, JSON-LD (`Person`), `robots.txt` e `site.webmanifest`.
+- **SEO e compartilhamento**: metadados, Open Graph, Twitter Card, JSON-LD (`Person`), `robots.txt`, `sitemap.xml` e `site.webmanifest`.
 
 ---
 
@@ -32,6 +34,7 @@ Portfólio profissional de **Deuzenias Silva**, Desenvolvedor Java Júnior com f
 ├── script.js             # Interações e acessibilidade (JS puro)
 ├── site.webmanifest      # Manifest para instalação/PWA básica
 ├── robots.txt            # Diretivas para mecanismos de busca
+├── sitemap.xml           # Sitemap com a URL publicada no GitHub Pages
 ├── README.md
 └── assets/
     ├── favicon.svg       # Favicon vetorial
@@ -157,7 +160,7 @@ chrome --headless=new --disable-gpu --hide-scrollbars \
   "file:///caminho/para/assets/og-image.svg"
 ```
 
-Ao publicar, atualize as URLs absolutas de `og:image` e `twitter:image` em `index.html` para o domínio final (redes sociais exigem URL absoluta).
+As URLs absolutas de `og:image`, `twitter:image` e `og:url` (além do `link rel="canonical"`) já apontam para o endereço publicado no GitHub Pages: `https://afeliciosilva.github.io/portfolio-deuzenias/`. Se o site mudar de domínio, atualize esses valores em `index.html`, o `url` e o `image` do JSON-LD, o `sitemap.xml` e o `robots.txt` — redes sociais exigem URL absoluta.
 
 ### 7. Tema inicial
 
@@ -189,9 +192,11 @@ O projeto é 100% estático e pode ser publicado em qualquer hospedagem:
 
 ### GitHub Pages
 
-1. Envie os arquivos para um repositório.
-2. Em **Settings → Pages**, selecione a branch e a pasta raiz.
-3. Acesse a URL gerada e ajuste as URLs absolutas de Open Graph.
+O site está publicado em **<https://afeliciosilva.github.io/portfolio-deuzenias/>** a partir do repositório [Afeliciosilva/portfolio-deuzenias](https://github.com/Afeliciosilva/portfolio-deuzenias).
+
+1. Envie os arquivos para o repositório (branch `main`).
+2. Em **Settings → Pages**, selecione **Deploy from a branch**: branch `main` e pasta `/ (root)`.
+3. Aguarde o fim do build e acesse a URL gerada. Se o domínio mudar, ajuste as URLs absolutas de Open Graph, o `sitemap.xml` e o `robots.txt`.
 
 ### Netlify / Vercel / Cloudflare Pages
 
